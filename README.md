@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/samrylanjamesharris/MonoView/releases/tag/1.0">
-    <img src="https://img.shields.io/badge/Download-MonoView.exe-000000?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
+    <img src="https://img.shields.io/badge/Download-MonoView-000000?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows-000000?style=for-the-badge" alt="Platform">
   <img src="https://img.shields.io/badge/Python-Tkinter-000000?style=for-the-badge" alt="Python Tkinter">
