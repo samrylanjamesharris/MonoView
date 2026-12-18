@@ -25,8 +25,8 @@
 ## Download
 
 1. Go to the [**Releases**](../../releases) page.
-2. Download the latest `MonoView.exe`.
-3. Run it directly—no installation required.
+2. Download the latest `MonoView Installer.exe`.
+3. Go through the install, and that's it.
 
 > **Tip:** You can pass an image or folder path directly to `MonoView.exe` (or set it as your default app for image files)[cite: 2].
 
